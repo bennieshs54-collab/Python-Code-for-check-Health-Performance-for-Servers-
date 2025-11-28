@@ -85,3 +85,29 @@ if __name__ == "__main__":
 
     backup_files(source_directory, destination_directory)
 </p>
+
+<p>
+import psutil
+import time
+
+# Threshold for CPU usage
+THRESHOLD = 80  # percentage
+
+print("Monitoring CPU usage...")
+
+try:
+    # Run forever until interrupted manually
+    while True:
+        cpu_usage = psutil.cpu_percent(interval=1)  # measure CPU usage every 1 sec
+        
+        if cpu_usage > THRESHOLD:
+            print(f"Alert! CPU usage exceeds threshold: {cpu_usage}%")
+        
+        time.sleep(1)  # delay avoids continuous rapid looping
+
+except KeyboardInterrupt:
+    print("\nMonitoring stopped by user.")
+
+except Exception as e:
+    print(f"An error occurred: {e}")
+</p>
