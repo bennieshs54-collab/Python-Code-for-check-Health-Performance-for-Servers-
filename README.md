@@ -79,6 +79,8 @@ def backup_files(source_dir, dest_dir):
             print(f"No changes: {file_name}")
 
 
+# Python code to check Health & Performance of sever.
+
 if __name__ == "__main__":
     source_directory = r"C:\Users\Dell\Desktop\Notes"
     destination_directory = r"C:\Users\Dell\Desktop\Backup"
